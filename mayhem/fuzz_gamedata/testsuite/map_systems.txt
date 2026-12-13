@@ -1,0 +1,376 @@
+# Copyright (c) 2014 by Michael Zahniser
+#
+# Endless Sky is free software: you can redistribute it and/or modify it under the
+# terms of the GNU General Public License as published by the Free Software
+# Foundation, either version 3 of the License, or (at your option) any later version.
+#
+# Endless Sky is distributed in the hope that it will be useful, but WITHOUT ANY
+# WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+# PARTICULAR PURPOSE. See the GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License along with
+# this program. If not, see <https://www.gnu.org/licenses/>.
+
+galaxy "Milky Way"
+	pos 112 22
+	sprite "ui/milky way"
+
+galaxy "label arachi"
+	pos -750 615
+
+galaxy "label core"
+	pos -136 130
+	sprite label/core
+
+galaxy "label deep"
+	pos -658 -300
+	sprite label/deep
+
+galaxy "label dirt belt"
+	pos -515 260
+	sprite "label/dirt belt"
+
+galaxy "label earth"
+	pos -420 94
+	sprite label/earth
+
+galaxy "label gegno"
+	pos 854 -544
+
+galaxy "label graveyard"
+	pos 100 630
+
+galaxy "label hai"
+	pos -74 -497
+
+galaxy "label incipias"
+	pos 300 -870
+
+galaxy "label kimek"
+	pos -1250 215
+
+galaxy "label korath"
+	pos 165 -347
+
+galaxy "label north"
+	pos -324 -332
+	sprite label/north
+
+galaxy "label outer limits"
+	pos -540 1260
+
+galaxy "label paradise"
+	pos -345 -136
+	sprite label/paradise
+
+galaxy "label rim"
+	pos -778 265
+	sprite label/rim
+
+galaxy "label saryds"
+	pos -1080 678
+
+galaxy "label south"
+	pos -566 501
+	sprite label/south
+
+galaxy "label successors"
+	pos -122 1385
+
+galaxy "label tangled shroud"
+	pos -300 1080
+
+galaxy "label twilight"
+	pos -420 750
+
+galaxy "label umbral"
+	pos 1150 -500
+
+galaxy "label wanderers"
+	pos -145 -753
+
+galaxy "label waste"
+	pos 160 380
+
+galaxy "pug empty galaxy"
+	pos 10000 7000
+	sprite ui/pleiades
+
+system "1 Axis"
+	pos -1274.63 267.214
+	government Coalition
+	attributes "kimek"
+	belt 1112
+	link "3 Axis"
+	link "4 Spring Rising"
+	link "4 Winter Rising"
+	link "Sol Kimek"
+	asteroids "small rock" 8 3.3166
+	asteroids "medium rock" 11 3.4454
+	asteroids "large rock" 1 3.1556
+	asteroids "small metal" 1 3.381
+	asteroids "medium metal" 149 4.347
+	asteroids "large metal" 11 3.9606
+	minables lead 11 3.87213
+	minables silicon 35 3.68659
+	minables tungsten 2 4.45307
+	trade Clothing 251
+	trade Electronics 831
+	trade Equipment 469
+	trade Food 231
+	trade "Heavy Metals" 1241
+	trade Industrial 767
+	trade "Luxury Goods" 1135
+	trade Medical 777
+	trade Metal 520
+	trade Plastic 384
+	fleet "Small Arach" 700
+	fleet "Large Arach" 1500
+	fleet "Small Kimek" 300
+	fleet "Large Kimek" 400
+	fleet "Small Saryd" 900
+	fleet "Large Saryd" 1800
+	fleet "Arach Miners" 2500
+	fleet "Kimek Miners" 2000
+	fleet "Saryd Miners" 3000
+	fleet Heliarch 450
+	object
+		sprite star/k5
+		distance 45.3586
+		offset 180
+	object
+		sprite star/m0
+		distance 60.2419
+	object
+		sprite planet/rock12-b
+		distance 298.105
+	object
+		sprite planet/cloud4-b
+		distance 728.595
+	object "Celestial Third"
+		sprite planet/ice4
+		distance 951.355
+	object
+		sprite planet/gas9-b
+		distance 1811.79
+		object
+			sprite planet/lava0
+			distance 229
+		object
+			sprite planet/dust1
+			distance 394
+		object
+			sprite planet/dust5
+			distance 565
+		object
+			sprite planet/ice8
+			distance 684
+
+system "10 Pole"
+	pos -1356.63 19.2137
+	government Coalition
+	attributes "kimek"
+	belt 1765
+	haze _menu/haze-67
+	link "16 Autumn Rising"
+	asteroids "small rock" 30 10.7996
+	asteroids "medium rock" 42 8.4448
+	asteroids "large rock" 2 8.12
+	asteroids "medium metal" 9 11.368
+	asteroids "large metal" 2 4.7096
+	minables neodymium 9 6.5036
+	minables silicon 17 4.2422
+	trade Clothing 335
+	trade Electronics 832
+	trade Equipment 444
+	trade Food 122
+	trade "Heavy Metals" 1228
+	trade Industrial 806
+	trade "Luxury Goods" 1009
+	trade Medical 710
+	trade Metal 300
+	trade Plastic 342
+	fleet "Small Arach" 1800
+	fleet "Large Arach" 8000
+	fleet "Small Kimek" 600
+	fleet "Large Kimek" 1600
+	fleet "Small Saryd" 1200
+	fleet "Large Saryd" 5000
+	fleet "Arach Miners" 12000
+	fleet "Kimek Miners" 2500
+	fleet "Saryd Miners" 7000
+	fleet Heliarch 700
+	object
+		sprite star/k0
+	object
+		sprite planet/ice2
+		distance 158.89
+	object "Second Rose"
+		sprite planet/cloud4
+		distance 483.25
+		object
+			sprite planet/rock17
+			distance 152
+	object
+		sprite planet/lava2-b
+		distance 1069.5
+	object
+		sprite planet/gas16
+		distance 1649.46
+	object
+		sprite planet/gas8-b
+		distance 2382.55
+		object
+			sprite planet/rhea
+			distance 230
+		object
+			sprite planet/dust3
+			distance 335
+		object
+			sprite planet/ice0
+			distance 490
+
+system "11 Autumn Above"
+	pos -1278.63 148.214
+	government Coalition
+	attributes "kimek"
+	belt 1099
+	haze _menu/haze-133
+	link "16 Autumn Rising"
+	link "7 Autumn Rising"
+	link "Sol Kimek"
+	asteroids "small rock" 1 4.1454
+	asteroids "medium rock" 28 3.2928
+	asteroids "large rock" 51 2.058
+	asteroids "small metal" 5 2.8812
+	asteroids "medium metal" 108 1.8816
+	asteroids "large metal" 8 2.793
+	minables gold 17 3.14953
+	minables titanium 46 3.06136
+	minables tungsten 8 3.33616
+	trade Clothing 202
+	trade Electronics 723
+	trade Equipment 518
+	trade Food 202
+	trade "Heavy Metals" 1084
+	trade Industrial 803
+	trade "Luxury Goods" 1132
+	trade Medical 608
+	trade Metal 328
+	trade Plastic 323
+	fleet "Small Arach" 800
+	fleet "Large Arach" 1800
+	fleet "Small Kimek" 300
+	fleet "Large Kimek" 500
+	fleet "Small Saryd" 900
+	fleet "Large Saryd" 2000
+	fleet "Arach Miners" 3000
+	fleet "Kimek Miners" 2000
+	fleet "Saryd Miners" 4000
+	fleet Heliarch 400
+	object
+		sprite star/g0
+		distance 37.0873
+	object
+		sprite star/k0
+		distance 81.7434
+		offset 180
+	object
+		sprite planet/gas10-hot
+		distance 536.616
+		object
+			sprite planet/ice8
+			distance 223
+		object
+			sprite planet/dust0-b
+			distance 310
+	object
+		sprite planet/rock12-b
+		distance 1117.31
+		object
+			sprite planet/rock3-b
+			distance 154
+	object
+		sprite planet/gas12
+		distance 2339.35
+		object
+			sprite planet/europa-b
+			distance 276
+		object
+			sprite planet/rock14
+			distance 419
+		object
+			sprite planet/dust7
+			distance 536
+
+system "11 Spring Below"
+	pos -1272.63 380.214
+	government Coalition
+	attributes "kimek"
+	belt 1932
+	link "3 Axis"
+	link "4 Spring Rising"
+	link "5 Spring Below"
+	asteroids "small rock" 36 3.808
+	asteroids "medium rock" 86 4.004
+	asteroids "large rock" 25 2.8
+	asteroids "small metal" 21 1.96
+	asteroids "medium metal" 41 3.696
+	asteroids "large metal" 13 2.128
+	minables silicon 5 3.88994
+	minables tungsten 32 4.67204
+	trade Clothing 291
+	trade Electronics 710
+	trade Equipment 493
+	trade Food 420
+	trade "Heavy Metals" 1205
+	trade Industrial 736
+	trade "Luxury Goods" 1212
+	trade Medical 801
+	trade Metal 549
+	trade Plastic 486
+	fleet "Small Arach" 1800
+	fleet "Large Arach" 3000
+	fleet "Small Kimek" 400
+	fleet "Large Kimek" 900
+	fleet "Small Saryd" 1200
+	fleet "Large Saryd" 3000
+	fleet "Arach Miners" 6000
+	fleet "Kimek Miners" 2500
+	fleet "Saryd Miners" 5000
+	fleet Heliarch 500
+	object
+		sprite star/k0
+		distance 44.3204
+		offset 180
+	object
+		sprite star/k5
+		distance 51.0989
+	object
+		sprite planet/rock16-b
+		distance 318.396
+		object
+			sprite planet/tethys-b
+			distance 115
+	object
+		sprite planet/dust7-b
+		distance 583.206
+	object "Third Umber"
+		sprite planet/rock4
+		distance 1145.97
+		object
+			sprite planet/oberon-b
+			distance 145
+	object
+		sprite planet/gas3-b
+		distance 2916.97
+		object
+			sprite planet/rhea
+			distance 274
+		object
+			sprite planet/dust3
+			distance 429
+		object
+			sprite planet/dust5-b
+			distance 540
+

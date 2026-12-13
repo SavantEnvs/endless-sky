@@ -1,0 +1,42 @@
+conversation
+	`Walking around the spaceport, you are approached by two Wanderers. One of them begins speaking in the Hai language, which your translator picks up. "Greetings, [stranger, curiosity]. We heard you are capable of [providing, gifting] help. Is this correct?"`
+	choice
+		`	"Yes it is. What do you need?"`
+			goto proposal
+		`	"Depends on how much you are willing to pay."`
+			goto jerk
+		`	"What do you mean?"`
+	branch hai
+		"reputation: Hai" > 100
+	branch war
+		has "main plot completed"
+	`	"Ambassador Sayari mentioned humans do many [jobs, hobbies] in their space. Or are we mistaken?"`
+	choice
+		`	"Indeed we do."`
+			goto proposal
+		`	"We only do those jobs to get paid."`
+			goto jerk
+	label war
+	`	"Ambassador Sayari mentioned you are great [hero, explorer] in human space, and solved many [issues, disasters]. Or are we mistaken?"`
+		goto choice2
+	label hai
+	`	"Ambassador Sayari mentioned you are great [hero, explorer], even in Hai space, and solved many [issues, disasters]. Or are we mistaken?"`
+		goto choice2
+	label choice2
+	choice
+		`	"I guess I could be considered a hero."`
+			goto proposal
+		`	"Calling me a 'great' hero would be an understatement."`
+			goto proposal
+		`	"That's me, but I would prefer some payment as well."`
+			goto jerk
+	label jerk
+	`	The speaking Wanderer looks at you with a blank expression, and simply says, "There can be [compensation, arrangements] of <payment> for the work.`
+	label proposal
+	`	"At the [body, planet] named Vara Ke'sok, there are [raids, conquests] by Unfettered that take place. During these, various structures get [damaged, hurt]. We wish you to help [fix, mend] these by carrying <tons> of [supplies, materials]."`
+	choice
+		`	"I'd be happy to do that."`
+		`	"Sorry, but I have more important matters to attend to."`
+			defer
+	`	When the Wanderer hears your translated response, they chatter in the Wanderer language to their friend, who nods and runs off towards a nearby warehouse. "We will load the cargo into the ship soon. I will [join, accompany] you to <planet> to direct the [healing, repairs]."`
+		accept

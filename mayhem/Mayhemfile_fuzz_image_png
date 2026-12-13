@@ -1,0 +1,9 @@
+project: savantenvs/endless-sky
+target: fuzz_image_png
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_image_png/testsuite
+cmds:
+  - cmd: /mayhem/build/out/fuzz_image_png
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/endless-sky
+target: fuzz_sound_wav
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_sound_wav/testsuite
+cmds:
+  - cmd: /mayhem/build/out/fuzz_sound_wav
+    libfuzzer: true
+    timeout: 10

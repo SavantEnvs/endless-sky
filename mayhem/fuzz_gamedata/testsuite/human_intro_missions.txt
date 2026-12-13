@@ -1,0 +1,122 @@
+# Copyright (c) 2014 by Michael Zahniser
+# Copyright (c) 2025 by Anarchist2
+#
+# Endless Sky is free software: you can redistribute it and/or modify it under the
+# terms of the GNU General Public License as published by the Free Software
+# Foundation, either version 3 of the License, or (at your option) any later version.
+#
+# Endless Sky is distributed in the hope that it will be useful, but WITHOUT ANY
+# WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+# PARTICULAR PURPOSE. See the GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License along with
+# this program. If not, see <https://www.gnu.org/licenses/>.
+
+conversation "intro mission"
+	branch deep
+		has "start: deep"
+	branch paradise
+		has "start: paradise"
+	branch syndicate
+		has "start: syndicate"
+	
+	`With some trepidation, you give the shipyard owner your money and take your new ship for a test drive, piloting it out of the shipyard and onto a spare landing pad by the spaceport. Then you get out and look the ship over a bit more closely. You are busy polishing out a few rust spots with a piece of steel wool when an old man in grease-stained coveralls walks up.`
+	`	"Nothing quite like buying your very first starship," he says.`
+	choice
+		`	"Yeah, I'm still kind of in shock over how much money I spent."`
+			goto money
+		`	"Well, I don't plan to get too attached to this one. I'll be flying something much nicer before long."`
+			goto bigger
+		`	"Beat it, old-timer, I've got more important things to do than chat with you."`
+			decline
+	label money
+	`	He grins. "I know the feeling. It's a crime how much interest the banks charge to first-timers. It's been that way ever since when I first started out."`
+		goto captain
+	label bigger
+	`	He smiles. "I'm sure you will. But there's something nice to having a ship you can pilot all by yourself. Believe me, once you have to start managing crew and paying salaries, or keeping track of a whole fleet, you'll miss these days when everything was simple."`
+		goto captain
+	
+	label deep
+	`With some trepidation, you hand one of the salespeople your money, and they give you the passcode to your starship, along with the number of the docking bay your ship is being transported to. By the time you arrive, your <model> is already there, beckoning you aboard. You spend a minute admiring your ship until a man walks up to you. You recognize him as the old man who rode the train with you, and you wave.`
+	`	He waves back, turns to look at your ship and says, "Nothing quite like buying your first starship, is there?"`
+	choice
+		`	"Yeah, it's a real beauty."`
+			goto beauty
+		`	"I'm hoping to fly a much better ship, honestly."`
+			goto bigger
+		`	"Sorry, but I'd like to be left alone."`
+			decline
+	label beauty
+	`	He grins. "And I'm sure you'll be modifying it for days on end to make it even more beautiful. God knows how long I spent tuning my own ships."`
+		goto captain
+	
+	label paradise
+	`With some trepidation, you hand over your money and take your new ship for a test drive, piloting it out of the shipyard and onto a spare landing pad in the spaceport. You disembark and spend a minute admiring your ship until an old man in grease-stained coveralls walks up to you.`
+	`	"Nothing quite like buying your first starship," he says.`
+	choice
+		`	"I can't wait to explore the galaxy!"`
+		`	"Just you wait; I'll be flying an entire fleet soon."`
+			goto bigger
+		`	"If I wanted to talk, I would have said something. Beat it."`
+			decline
+	`	He grins. "Well, don't be too hasty. The galaxy is a big and dangerous place, and not for the fainthearted. It'll be quite a while until you can make the universe your oyster. Took me decades."`
+		goto captain
+	
+	label syndicate
+	branch jackal
+		has "Intro [0 Jackal]: offered"
+		has "ship model: Jackal"
+	`With a strange sense of relief, you give the salesman your money and jump into your new ship. The flight from the shipyard to the landing bays has you navigate through tunnels with only centimeters of clearance in all directions. After setting your ship down and disembarking, an old man in grease-stained coveralls approaches you.`
+	`	"Nothing quite like buying your first starship," he says.`
+	choice
+		`	"I'm just glad to be free from working for someone else."`
+		`	"And there's nothing quite like going six hundred thousand credits into debt."`
+			goto money
+		`	"If I wanted to talk with you, I'd have said something. Leave me alone."`
+			decline
+	`	He grins. "Well, I wouldn't be so sure yet. Often, the quickest way to fame and fortune is to curry favor with the big players. I always preferred to work by myself, though."`
+		goto captain
+	
+	label jackal
+	`Sure enough, you find your new Jackal waiting in one of the port's landing bays. You start to examine the <ship>, and your worst fears are realized. Of the ship's outfits, the only one to pass any safety tests is the battery; you'll have to completely replace everything else. As you rip out broken components and throw them in the nearest dumpster, an old man in grease-stained coveralls approaches you.`
+	`	"Looks like you've landed yourself a real lemon, haven'tcha?" he says.`
+	choice
+		`	"Yep."`
+		`	"Look, I'm having a really bad day today. Bother someone else."`
+			decline
+	`	"Well, there's no point crying over jettisoned cargo. Mind if I give you a hand?"`
+	`	With the old man's help, you manage to clear out the Jackal before nightfall. "Haven't had to do this to a ship in a long time. Still, it's nice to have a blank slate when you're outfitting your fleet."`
+	
+	label captain
+	`	"You're a captain?" you ask.`
+	`	"Was," he says. "Sold off my fleet a few days ago, and I already miss it. But it was time. Time for me to retire." His voice trails off, then his face lights up. "Say, any chance I could hitch a ride with you, maybe show you the ropes, give you some pointers? I could pay you, of course."`
+	choice
+		`	"Sure, where are you trying to get to?"`
+		`	"I'd rather figure things out on my own."`
+			decline
+	`	"Well," he says, "I've got a spot reserved in a retirement home, but I don't mind taking a roundabout way to get there. For starters, how about you give me a lift to <planet>? It's just one jump away from here; I can mark it on your map."`
+	choice
+		`	"Sounds good!"`
+			goto end
+		`	"How much will you pay me?"`
+	`	"That's kind of a rude question," he says, "but I'll pay you ten thousand credits. I guarantee you that's more than any captain ever gets for carrying one passenger for one day."`
+	choice
+		`	"That's really generous. Thank you."`
+			goto end
+		`	"You're treating me like a charity case? No thanks, I'll earn my money legitimately."`
+			decline
+	label end
+	`	"Great," he says. "My name is James, by the way."`
+	`	"<first> <last>," you say.`
+	`	"I'm looking forward to traveling with you, Captain <last>," says James.`
+		to display
+			not "name: Michael Zahniser"
+	`	"<first> <last>?" he stops for a moment. "I've heard that name before. Reminds me of someone famous, I think," says James. "Anyways, I'm looking forward to traveling with you."`
+		to display
+			has "name: Michael Zahniser"
+	
+	`	As you're helping him wheel his luggage aboard and showing him his bunk, he says, "Before we take off, you might head on over to the trading center and <trade>; we can sell those for a good profit on <planet>.`
+	`	"Also make sure to visit the local outfitter. <while>, every world with an outfitter will at least carry a map with information on the neighboring systems. Buying them can help if you're not quite sure where you're going."`
+		accept
+
+

@@ -1,0 +1,63 @@
+pilot Bobby Bughunter
+date 16 11 3013
+system Rutilicus
+planet "New Boston"
+clearance
+"map coloring" -6
+"map zoom" 0
+account
+	credits 200000000
+ship Sparrow
+	name "My First Fighter"
+	sprite ship/sparrow
+	thumbnail thumbnail/sparrow
+	attributes
+		category Interceptor
+		cost 225000
+		mass 50
+		bunks 2
+		"cargo space" 15
+		drag 0.9
+		"engine capacity" 400
+		"fuel capacity" 300
+		"gun ports" 2
+		"heat dissipation" 0.8
+		hull 300
+		"outfit space" 1300
+		"required crew" 1
+		shields 1200
+		"weapon capacity" 200
+	outfits
+		"Beam Laser" 2
+		"Chipmunk Plasma Steering"
+		"Chipmunk Plasma Thruster"
+		"D14-RN Shield Generator"
+		Hyperdrive
+		"LP036a Battery Pack"
+		"nGVF-BB Fuel Cell"
+	crew 1
+	fuel 300
+	shields 1200
+	hull 300
+	position 0 0
+	engine -5 35
+		zoom 1
+		angle 0
+		under
+	engine 5 35
+		zoom 1
+		angle 0
+		under
+	gun -7 -10 "Beam Laser"
+		under
+	gun 7 -10 "Beam Laser"
+		under
+	leak flame 60 80
+	explode "small explosion" 5
+	explode "tiny explosion" 15
+	system Sol
+	planet Earth
+visited Sol
+"visited planet" Earth
+visited Rutilicus
+"visited planet" "New Boston"

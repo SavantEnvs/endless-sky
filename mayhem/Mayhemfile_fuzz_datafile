@@ -1,0 +1,9 @@
+project: savantenvs/endless-sky
+target: fuzz_datafile
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_datafile/testsuite
+cmds:
+  - cmd: /mayhem/build/out/fuzz_datafile
+    libfuzzer: true
+    timeout: 10

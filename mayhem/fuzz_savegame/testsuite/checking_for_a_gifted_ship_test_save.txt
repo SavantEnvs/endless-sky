@@ -1,0 +1,90 @@
+pilot Bobbi Bughunter
+date 16 11 3013
+system Sol
+planet Luna
+ship "Star Barge"
+	name "Buggy Barge"
+	sprite "ship/star barge"
+	attributes
+		category "Light Freighter"
+		cost 190000
+		mass 70
+		bunks 3
+		"cargo space" 50
+		drag 2.1
+		"engine capacity" 40
+		"fuel capacity" 300
+		"heat dissipation" 0.8
+		hull 1000
+		"outfit space" 130
+		"required crew" 1
+		shields 600
+		"turret mounts" 1
+		"weapon capacity" 20
+	outfits
+		"X1700 Ion Thruster"
+		"X1200 Ion Steering"
+		Hyperdrive
+		"Anti-Missile Turret"
+		"D14-RN Shield Generator"
+		"nGVF-BB Fuel Cell"
+		"LP036a Battery Pack"
+	crew 1
+	fuel 300
+	shields 600
+	hull 1000
+	engine -9 38 1
+	engine 9 38 1
+	turret 0 -8 "Anti-Missile Turret"
+	leak leak 60 50
+	explode "tiny explosion" 10
+	explode "small explosion" 10
+	system Sol
+	planet Luna
+ship "Heavy Shuttle"
+	sprite "ship/heavy shuttle"
+	thumbnail "thumbnail/heavy shuttle"
+	attributes
+		category "Transport"
+		cost 470000
+		shields 700
+		hull 700
+		"required crew" 1
+		bunks 10
+		mass 90
+		drag 1.9
+		"heat dissipation" .8
+		"fuel capacity" 500
+		"cargo space" 40
+		"outfit space" 130
+		"weapon capacity" 16
+		"engine capacity" 65
+		weapon
+			"blast radius" 12
+			"shield damage" 120
+			"hull damage" 60
+			"hit force" 180
+	outfits
+		"nGVF-AA Fuel Cell"
+		"LP036a Battery Pack"
+		"D14-RN Shield Generator"
+		"X2700 Ion Thruster"
+		"X2200 Ion Steering"
+		"Hyperdrive"
+	crew 1
+	fuel 500
+	shields 700
+	hull 700
+	engine -6.5 38.5
+	engine 6.5 38.5
+	gun -3 -38.5
+	gun 3 -38.5
+	leak "leak" 60 50
+	explode "tiny explosion" 10
+	explode "small explosion" 5
+	system Sol
+	planet Luna
+account
+	credits 700000
+	score 400
+	history

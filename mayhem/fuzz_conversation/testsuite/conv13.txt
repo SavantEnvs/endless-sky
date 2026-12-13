@@ -1,0 +1,24 @@
+conversation
+	`On <origin>, you meet up with Iktat Rek and the Hai ambassador Sayari, and tell them that you just helped to drive off an Unfettered raid on the Wanderer water world of Vara Ke'sok. "The situation is not [sustainable, livable]," says Rek. "Perhaps the Unfettered are the ones [chosen, intended] to [inherit, receive] the fruit of our labors here, but until the Eye beckons us to a new [home, place] we have nowhere else to go."`
+	choice
+		`	"You're saying that after working so hard to restore these worlds, you would give them to someone as destructive as the Unfettered?"`
+		`	"That can't be right. The Unfettered wrecked their own worlds. They would wreck yours as well."`
+	`	"That is the [way, calling] of the Wanderers," says Rek. "We [restore, repair] worlds and leave them to others, knowing that their new [caretakers, overseers] will squander their wealth."`
+	`	"But why?" you ask. "Why do so much work for the sake of others who will waste what you have made?"`
+	`	"Because we have tended the graveyards of a hundred failed species," says Rek, "who [spent, burned] all their resources before learning [wisdom, balance]. Put any creature in too small a cage, and it will [befoul, soil, defile] its own home and die. Give it more [space, opportunity] and it may flourish." He says to Sayari, "Ambassador, are we [foolish, simple] to have this hope?"`
+	`	Sayari says, "The Unfettered did not make war with you or with us until recently, when their three worlds began to die. Give them a new frontier, and we may have peace again."`
+	choice
+		`	"But what can we do about their attacks?"`
+			goto attacks
+		`	"Rather than helping to expand and clean up those 'cages,' why not do something about the ones who built those cages in the first place?"`
+	`	Sayari says, "Set every species loose to make war on each other? That would be foolishness. War favors the strong, not the wise."`
+	`	Iktat Rek nods in agreement. "Life is too [prolific, creative]," he says. "New species are born too often, and new planets, too seldom, if each species were to take all that it [demands, covets]. So, there must be [limits, divisions]."`
+	`	"Then what can we do about the Unfettered?" you ask, "Won't they eventually desire even more?"`
+	label attacks
+	`	Sayari says, "To buy time, you can offer them food in exchange for peace. Call it 'tribute,' not charity, or you will offend their pride."`
+	`	Rek says, "This is the best [plan, option] I have heard. <last>, will you carry me to <planet> to arrange for a shipment of food?"`
+	choice
+		`	"Sure, I can do that."`
+			accept
+		`	"Sorry, I don't want to assist the Wanderers any more."`
+			decline

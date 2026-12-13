@@ -1,0 +1,83 @@
+# Copyright (c) 2017 by Michael Zahniser
+#
+# Endless Sky is free software: you can redistribute it and/or modify it under the
+# terms of the GNU General Public License as published by the Free Software
+# Foundation, either version 3 of the License, or (at your option) any later version.
+#
+# Endless Sky is distributed in the hope that it will be useful, but WITHOUT ANY
+# WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+# PARTICULAR PURPOSE. See the GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License along with
+# this program. If not, see <https://www.gnu.org/licenses/>.
+
+
+phrase "merchant names"
+	word
+		"Freelance"
+		"Merchant"
+		"Spacecraft"
+		"Spaceship"
+		"Starship"
+	word
+		" "
+	word
+		"captain"
+		"pilot"
+
+
+news "merchant anywhere"
+	location
+		government "Republic" "Free Worlds" "Syndicate" "Neutral" "Independent" "Hai" "Quarg"
+		not
+			government "Quarg"
+			not attributes "human"
+	name
+		phrase
+			"merchant names"
+	message
+		word
+			`"`
+		word
+			"Can you believe how little they pay for used ships and outfits these days? It's just a scandal!"
+			"You know, planets as nice as this one make me want to think about selling off my fleet and retiring."
+			"I can't wait to get off this planet. What a dump!"
+			"Nice ship, captain. I hope I can afford something like that some day."
+			"I keep hearing rumors about ships disappearing north of Syndicate space. It's probably a bunch of hot air, but either way, I'm staying away from there!"
+			"I used to be a farmer, dealing with dirt and plants and animals all day. I had dozens of full barns. Thought I had it all. One day, I realized none of it was making me happy. I sold my farm to a retiring merchant and bought their fleet. Best thing I ever did."
+			"I'm barely able to turn a profit with the terrible prices at this port."
+			"It kind of boggles my mind to imagine that tomorrow I'll be a dozen light-years away. We lead exciting lives, but sometimes I wonder if we don't take enough time to appreciate what's right in front of us."
+			"Watch out for pirates! Those lowlifes will snatch every spool of thread out of your hold if you give them the chance. My advice: when you run into them, don't leave anything left to bury."
+			"Don't call the Luna shipyard workers Lunatics. They seem to be very sensitive about it."
+			"The people from Earth are called Earthlings, but the people from Mars don't want to be called Martians due to those stupid old science fiction stories."
+			"Somebody installed my anti-gravity plates upside-down. Luckily I saw it in time! Can you imagine what would have happened if I wouldn't have seen it?"
+			"To the optimist the glass is half full, but zero gravity is even better, because there you don't even need the glass."
+			"My ship has a built-in cinema, an artificial gravity pool, and an indoor roller-coaster. But you also have a nice ship, I guess."
+			"Hey, didn't I see you 3 weeks ago in the 'The Space Bar' on Bourne?"
+			"No bread is better than half a loaf, because then the passengers won't fight over it."
+			"A painting is worth a thousand words, because the profit margin on transporting visual art is much higher than on dry literature."
+			"A journey of a thousand miles has too short of a distance to make any profit."
+			"The other day I happened across a rock band whose transport flaked out. Good thing I had seats for all eight of them, because it got me into a free concert at their next stop."
+			"Always look for work that provides a lot of detail. The more interesting it sounds, the more likely it is to end up giving you stories to tell your kids someday."
+			"For some reason, boring jobs almost never hang out in the spaceport. So, if you are looking for interesting or at least varied work..."
+			"If you can't stand the heat, stay out of the solar storms."
+			"Silence is golden, except when you are listening to the life support systems."
+			"Even in this day and age some people still say 'the sun goes down,' instead of the more appropriate 'the sun goes behind the horizon.'"
+			"Every transport problem has 3 solutions; take it, leave it or dump it. If you cannot take it, then leave it. If you are not allowed to leave it, then dump it."
+			"Better a Firebird in the sky, than two Firebirds in the hand. Firebirds are not supposed to be held in the hand."
+			"We have a great life; hit the sky thrusting!"
+			"It's better to light a thruster than curse the darkness."
+			"Nothing ventured, nothing gained. I always invest all my profits in new ships."
+			"Fortune favors the bold. Look at the valuable minerals I found in the uninhabited system two jumps from here."
+			"Having both feet firmly on the ground doesn't make you take one step to completing your missions."
+			"The darkest hour is just before the departure."
+			"Don't look a gift shuttle in the engine outlets."
+			"Getting there is half the fun. Getting paid is the other half."
+			"Being a pilot isn't all fun and games. We have angry customers, hostile pirates, and asteroids to deal with."
+			"We're always at risk of being killed by faulty equipment, solar storms, asteroids, pirates or angry customers. Ever wonder why you didn't just take a desk job?"
+			"You think highly of that boat of yours? My ship is ten times larger."
+		word
+			`"`
+
+
+
